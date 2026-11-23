@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 
-import { loginSchema, registerSchema } from "@lj/shared";
+import { loginSchema, registerSchema } from "@dagone/shared";
 
 const validUserData = {
   email: "test@example.com",

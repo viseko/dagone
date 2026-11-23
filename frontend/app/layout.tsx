@@ -7,7 +7,7 @@ import { Header } from "@/widgets/header";
 import "@/shared/styles/globals.scss";
 
 export const metadata: Metadata = {
-  title: "LJ Reborn",
+  title: "Dagone",
   description: "Блог в духе ЖЖ",
 };
 

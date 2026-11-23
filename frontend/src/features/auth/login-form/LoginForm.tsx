@@ -4,7 +4,7 @@ import type { FormHTMLAttributes, SubmitEvent } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 
-import { loginSchema } from "@lj/shared";
+import { loginSchema } from "@dagone/shared";
 
 import { useUserStore } from "@/entities/user";
 import { getErrorMessage } from "@/shared/api/getErrorMessage";

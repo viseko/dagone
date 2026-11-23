@@ -3,7 +3,7 @@ import "server-only";
 import { cookies } from "next/headers";
 import { errors, importSPKI, type JWTPayload, jwtVerify } from "jose";
 
-import { accessTokenPayloadSchema } from "@lj/shared";
+import { accessTokenPayloadSchema } from "@dagone/shared";
 
 let keyPromise: Promise<CryptoKey> | undefined;
 

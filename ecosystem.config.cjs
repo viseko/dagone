@@ -3,14 +3,14 @@ module.exports = {
     {
       name: "dagone-backend",
       script: "pnpm",
-      args: "--filter @lj/backend start",
+      args: "--filter @dagone/backend start",
       interpreter: "none",
       cwd: __dirname,
     },
     {
       name: "dagone-frontend",
       script: "pnpm",
-      args: "--filter @lj/frontend start -p 3020 -H 127.0.0.1",
+      args: "--filter @dagone/frontend start -p 3020 -H 127.0.0.1",
       interpreter: "none",
       cwd: __dirname,
     },

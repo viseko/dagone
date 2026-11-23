@@ -1,5 +1,5 @@
 {
-  "name": "lj-reborn",
+  "name": "dagone",
   "private": true,
   "version": "0.0.0",
   "description": "",
@@ -9,12 +9,12 @@
     "lint": "eslint",
     "lint:fix": "eslint --fix",
     "prepare": "husky",
-    "dev:back": "pnpm --filter @lj/backend dev",
-    "dev:front": "pnpm --filter @lj/frontend dev",
-    "test:back": "pnpm --filter @lj/backend test",
-    "test:front": "pnpm --filter @lj/frontend test",
-    "test:e2e": "pnpm --filter @lj/e2e test",
-    "test:shared": "pnpm --filter @lj/shared test"
+    "dev:back": "pnpm --filter @dagone/backend dev",
+    "dev:front": "pnpm --filter @dagone/frontend dev",
+    "test:back": "pnpm --filter @dagone/backend test",
+    "test:front": "pnpm --filter @dagone/frontend test",
+    "test:e2e": "pnpm --filter @dagone/e2e test",
+    "test:shared": "pnpm --filter @dagone/shared test"
   },
   "keywords": [],
   "author": "Viseko23 <viseko23@gmail.com>",
@@ -45,7 +45,7 @@
       "prettier --write"
     ],
     "*.scss": [
-      "pnpm --filter @lj/frontend exec stylelint --fix",
+      "pnpm --filter @dagone/frontend exec stylelint --fix",
       "prettier --write"
     ],
     "*.{json,md,yml,yaml,css}": [

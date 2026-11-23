@@ -16,7 +16,7 @@ export const Header = () => {
           href="/"
           className={styles.logo}
         >
-          LJ Reborn
+          Dagone
         </Link>
 
         <Suspense fallback={null}>

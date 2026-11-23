@@ -62,7 +62,7 @@ importers:
       '@fastify/jwt':
         specifier: 10.2.2
         version: 10.2.2
-      '@lj/shared':
+      '@dagone/shared':
         specifier: workspace:*
         version: link:../packages/shared
       '@prisma/adapter-pg':
@@ -129,7 +129,7 @@ importers:
 
   frontend:
     dependencies:
-      '@lj/shared':
+      '@dagone/shared':
         specifier: workspace:*
         version: link:../packages/shared
       clsx:

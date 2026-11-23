@@ -1,4 +1,4 @@
-# LJ Reborn
+# Dagone
 
 Учебный фулстак-проект: переосмысление LiveJournal. Claude — ментор (см. output style `mentor`), весь код и конфиги пишет ученик.
 
@@ -14,7 +14,7 @@
 - Линт на весь монорепо (единый flat-config): `pnpm lint`
 - Форматирование: `pnpm format:check` / `pnpm format`
 - Тайпчек: `pnpm exec tsc --noEmit` (из корня пакета) или `pnpm --filter <пакет> exec tsc --noEmit`
-- Тесты: `pnpm --filter backend test`, `pnpm --filter @lj/shared test` (у `frontend` юнит-тестов пока нет)
+- Тесты: `pnpm --filter backend test`, `pnpm --filter @dagone/shared test` (у `frontend` юнит-тестов пока нет)
 - Stylelint (только `frontend`): `pnpm --filter frontend exec stylelint "src/**/*.scss"`
 - Ментор не запускает `pnpm add/install`, миграции Prisma и git-команды, меняющие историю: это делает ученик, ментор объясняет, что и зачем.
 

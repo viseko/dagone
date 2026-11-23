@@ -5,7 +5,7 @@ import z from "zod";
 config();
 
 const DEFAULT_CORS_ORIGIN = "http://localhost:3000";
-const DEFAULT_MAIL_FROM = "LJ Reborn <no-reply@lj.local>";
+const DEFAULT_MAIL_FROM = "Dagone <no-reply@lj.local>";
 
 const REQUIRED_IN_PROD = [
   "SMTP_HOST",

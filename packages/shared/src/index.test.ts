@@ -41,6 +41,16 @@ describe("register test", () => {
     const result = registerSchema.safeParse(validUserData);
     expect(result.success).toBe(true);
   });
+
+  it("login reserved", () => {
+    const result = registerSchema.safeParse({
+      ...validUserData,
+      login: "www",
+    });
+
+    expect(result.success).toBe(false);
+    expect(result.error?.issues[0]!.message).toBe("Этот логин зарезервирован");
+  });
 });
 
 describe("login test", () => {

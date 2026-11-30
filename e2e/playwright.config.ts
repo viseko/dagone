@@ -41,7 +41,7 @@ export default defineConfig({
   webServer: [
     {
       // бекенд: без watch - в тестах перезапуск по изменению файлов не нужен
-      command: "pnpm --filter @dagone/backend start",
+      command: "pnpm --filter backend start",
       url: `${BACKEND_URL}/health`,
       env: {
         PORT: BACKEND_PORT,
@@ -55,7 +55,7 @@ export default defineConfig({
     },
     {
       // фронтенд: продакшен-сборка; NEXT_PUBLIC_API вшивается в код при build
-      command: `pnpm --filter @dagone/frontend build && pnpm --filter @dagone/frontend start -p ${FRONTEND_PORT}`,
+      command: `pnpm --filter frontend build && pnpm --filter frontend start -p ${FRONTEND_PORT}`,
       url: FRONTEND_URL,
       env: {
         NEXT_PUBLIC_API_URL: BACKEND_URL,

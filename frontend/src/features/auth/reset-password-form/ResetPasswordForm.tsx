@@ -4,7 +4,7 @@ import type { FormHTMLAttributes, SubmitEvent } from "react";
 import { useSearchParams } from "next/navigation";
 import { useRouter } from "next/navigation";
 
-import { resetPasswordSchema } from "@dagone/shared";
+import { resetPasswordSchema } from "shared";
 
 import { apiFetch } from "@/shared/api/clients";
 import { getErrorMessage } from "@/shared/api/getErrorMessage";

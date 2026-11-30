@@ -47,19 +47,19 @@ jobs:
         run: pnpm format:check
 
       - name: Prisma generation
-        run: pnpm --filter @dagone/backend exec prisma generate
+        run: pnpm --filter backend exec prisma generate
 
       - name: Next.js types generation
-        run: pnpm --filter @dagone/frontend exec next typegen
+        run: pnpm --filter frontend exec next typegen
 
       - name: Type check
         run: pnpm -r exec tsc --noEmit
 
       - name: Stylelint
-        run: pnpm --filter @dagone/frontend lint:scss
+        run: pnpm --filter frontend lint:scss
 
       - name: Prisma migrations
-        run: pnpm --filter @dagone/backend exec prisma migrate deploy
+        run: pnpm --filter backend exec prisma migrate deploy
 
       - name: Test backend
         run: pnpm test:back
@@ -68,7 +68,7 @@ jobs:
         run: pnpm test:shared
 
       - name: Install Playwright
-        run: pnpm --filter @dagone/e2e exec playwright install --with-deps chromium
+        run: pnpm --filter e2e exec playwright install --with-deps chromium
 
       - name: Test E2E
         run: pnpm test:e2e
@@ -98,8 +98,8 @@ jobs:
           cd "$HOME/lj-reborn"
           git pull --ff-only
           pnpm install --frozen-lockfile
-          pnpm --filter @dagone/backend exec prisma generate
-          pnpm --filter @dagone/backend exec prisma migrate deploy
-          NEXT_PUBLIC_API_URL=https://api.dagone.ru pnpm --filter @dagone/frontend build
+          pnpm --filter backend exec prisma generate
+          pnpm --filter backend exec prisma migrate deploy
+          NEXT_PUBLIC_API_URL=https://api.dagone.ru pnpm --filter frontend build
           pm2 reload ecosystem.config.cjs --update-env
           EOF

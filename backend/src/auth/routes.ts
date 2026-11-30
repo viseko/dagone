@@ -6,7 +6,7 @@ import {
   loginSchema,
   registerSchema,
   resetPasswordSchema,
-} from "@dagone/shared";
+} from "shared";
 
 import { env } from "../env.js";
 import { PASSWORD_RESET_TOKEN_TTL_MINUTES } from "./constants.js";

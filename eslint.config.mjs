@@ -46,7 +46,7 @@ export default defineConfig([
           groups: [
             ["^\\u0000"], // side-effect: import "server-only"
             ["^react", "^next", "^@?\\w"], // внешние пакеты
-            ["^@dagone/"], // наши воркспейсы
+            ["^shared"], // наш воркспейс
             ["^@/"], // алиас внутри пакета
             ["^\\."], // относительные
             ["\\.s?css$"], // стили последними

@@ -4,7 +4,7 @@ import type { FormHTMLAttributes, SubmitEvent } from "react";
 import { useState } from "react";
 import Link from "next/link";
 
-import { forgotPasswordSchema } from "@dagone/shared";
+import { forgotPasswordSchema } from "shared";
 
 import { apiFetch } from "@/shared/api/clients";
 import { getErrorMessage } from "@/shared/api/getErrorMessage";

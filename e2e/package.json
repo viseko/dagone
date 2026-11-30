@@ -1,5 +1,5 @@
 {
-  "name": "@dagone/e2e",
+  "name": "e2e",
   "version": "0.0.0",
   "private": true,
   "type": "module",

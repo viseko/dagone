@@ -1,5 +1,5 @@
 {
-  "name": "@dagone/frontend",
+  "name": "frontend",
   "version": "0.1.0",
   "private": true,
   "scripts": {
@@ -13,7 +13,7 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@dagone/shared": "workspace:*",
+    "shared": "workspace:*",
     "clsx": "^2.1.1",
     "jose": "^6.2.13",
     "lucide-react": "^1.63.0",

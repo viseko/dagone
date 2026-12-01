@@ -22,6 +22,8 @@ model User {
   updatedAt DateTime @updatedAt
   refreshTokens RefreshToken[]
   passwordResetTokens PasswordResetToken[]
+  bio String? @db.VarChar(1000)
+  avatarPath String?
 }
 
 model RefreshToken {
